@@ -1,0 +1,13 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.6800540000000002">
+<testsuite name="Screenshot.spec.ts" timestamp="2026-12-04T02:35:26.565Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.874" errors="0">
+<testcase name="Screenshot with Config" classname="Screenshot.spec.ts" time="0.874">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\Screenshot-Screenshot-with-Config-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\Screenshot-Screenshot-with-Config-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

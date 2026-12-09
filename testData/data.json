@@ -1,0 +1,37 @@
+  {
+    "valid":[
+  {
+    "id": 1,
+    "url": "https://www.saucedemo.com",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "assertion": "https://www.saucedemo.com/inventory.html"
+  },
+  
+  {
+    "id": 2,
+    "url": "https://www.saucedemo.com",
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "assertion": "https://www.saucedemo.com/inventory.html"
+  }
+    ],
+
+    "invalid":[
+      {
+        "id": 1,
+    "url": "https://www.saucedemo.com",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "assertion": "https://www.saucedemo.com"
+  },
+  
+  {
+    "id": 2,
+    "url": "https://www.saucedemo.com",
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "assertion": "https://www.saucedemo.com"
+      }
+    ]
+  }

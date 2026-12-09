@@ -1,0 +1,34 @@
+[
+  {
+    "id":1,
+    "url": "https://demoqa.com/automation-practice-form",
+    "Name": "Anitha",
+    "Lastname": "Reddy",
+    "Email": "anitha@gmail.com",
+    "Gender": "Female",
+    "Mobile": "1234567890",
+    "DOB": "10 November 2026",
+    "Subjects": "Computers",
+    "Hobbies": ["Sports"],
+    "Picture": "C:/Pictures/img1.jpg",
+    "CurrentAddress": "Address1",
+    "Stateandcity": "Rajasthan",
+    "city": "Jaipur"
+  },
+  {
+    "id":2,
+    "url": "https://demoqa.com/automation-practice-form",
+    "Name": "Krishna",
+    "Lastname": "Kumar",
+    "Email": "krishna@gmail.com",
+    "Gender": "Male",
+    "Mobile": "9876543210",
+    "DOB": "15 October 2026",
+    "Subjects": "Maths",
+    "Hobbies": ["Reading", "Music"],
+    "Picture": "C:/Pictures/img2.jpg",
+    "CurrentAddress": "Address2",
+    "Stateandcity": "NCR",
+    "city": "Delhi"
+  }
+]
