@@ -5,7 +5,7 @@ import data from "../testData/login.json"
 
 test("login+pom", async ({ page }) => {
     let lp = new loginpage(page)
-
+    // updating th edteails
     await page.goto("https://www.saucedemo.com/")
     await lp.username.fill("standard_user")
     await lp.password.fill("secret_sauce")
